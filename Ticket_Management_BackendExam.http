@@ -1,0 +1,6 @@
+@Ticket_Management_BackendExam_HostAddress = http://localhost:5177
+
+GET {{Ticket_Management_BackendExam_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
